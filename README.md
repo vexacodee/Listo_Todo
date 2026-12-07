@@ -19,9 +19,6 @@ Listo Todo is designed to help users organize their daily tasks, manage their pr
 - [Flutter Riverpod](https://riverpod.dev/)
 - [Go Router](https://pub.dev/packages/go_router)
 
-## 📱 Screenshots
-
-<!-- Add your application screenshots here -->
 
 ## 🚀 Getting Started
 
